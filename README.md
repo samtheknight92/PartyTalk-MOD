@@ -6,6 +6,8 @@ with its own personality, moods and memories. They react to battles, pick their 
 moves, can refuse your orders, and chat with you (and your stream) in a Twitch-style
 chat page.
 
+▶ Watch the video to see it in action: [LINK](https://youtu.be/zE6MjYM4yKg)
+
 ## What you need
 
 - A **Windows** PC.
