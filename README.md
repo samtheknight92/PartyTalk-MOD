@@ -45,4 +45,4 @@ Nintendo, Game Freak, Creatures Inc. or The Pokémon Company. Pokémon and all r
 names are trademarks of their respective owners. PartyTalk contains no game files,
 ROMs, sprites or music: you need your own Pokémon Essentials fan game.
 
-Made by Sam, with Claude.
+Made by Sam, with Claude. MIT licence (see `LICENSE`).
